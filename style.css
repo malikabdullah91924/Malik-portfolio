@@ -1,0 +1,98 @@
+* {
+            margin: 0%;
+            padding: 0%;
+        }
+        /* head section */
+        #headbox {
+            border: 2px solid black;
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+
+        }
+        /* main box for boxes */
+        #mainbox {
+            border: 2px solid black;
+            display: flex;
+            padding: 20px;
+             
+
+        }
+        /* Form box1 to box3 */
+        #box1 {
+            border: 1px solid blue;
+            width: 30%;
+            height: 200px;
+            background-color: lightblue;
+            text-align: center;
+            margin: 10px;
+
+        }
+        #box1:hover{
+            background-color: blue;
+             
+        }
+
+        #box2 {
+            border: 1px solid green;
+            width: 30%;
+            height: 200px;
+            background-color: lightgreen;
+            text-align: center;
+            margin: 10px;
+
+        }
+        #box2:hover{
+            background-color: green;
+        }
+
+        #box3 {
+            border: 1px solid orange;
+            width: 30%;
+            height: 200px;
+            background-color: lightyellow;
+            text-align: center;
+            margin: 10px;
+
+        }
+        #box3:hover{
+            background-color: orange;
+        }
+            /* All H2 heading */
+        h2{
+            color:black;
+            font-size: 32px;
+            padding: 10px;
+            margin: 10px;
+
+        }
+        h2:hover{
+            color: white;
+        }
+
+            /* All paragraph */
+        .para{
+            color:darkblue;
+            font-size: 20px;
+            word-spacing: 5px;
+            
+        }
+        /* footer box */
+        .footbox{
+            border: 2px solid black;
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: px;
+            margin-top: ;
+
+        }
+        /* buttton */
+        button{
+            padding: 10px;
+            margin-top: 15px;
+            color: black;
+            background-color: yellow;
+            border-radius: 10px;
+        }
